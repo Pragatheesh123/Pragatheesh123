@@ -2,9 +2,8 @@
 
 # Hi, I'm Pragatheesh Senthil 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+MS Excel;Turning+messy+data+into+clear+answers;Open+to+Data+%2F+Business+Analyst+roles+%E2%80%94+Jan+2027" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+MS+Excel;Retention+%C2%B7+Churn+%C2%B7+A%2FB+Testing+%C2%B7+Dashboards;Open+to+Data+%2F+Business+Analyst+roles+%E2%80%94+Jan+2027" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=Pragatheesh123&label=Profile+views&color=2F81F7&style=for-the-badge" alt="Profile views" />
 
 </div>
 
@@ -22,6 +21,7 @@
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🗄️ Databases & Data Modelling
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -115,4 +115,8 @@
   <a href="https://pragatheesh-portfolio.vercel.app"><img src="https://img.shields.io/badge/pragatheesh--portfolio.vercel.app-000000?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   &nbsp;
   <a href="mailto:pragsen98@gmail.com"><img src="https://img.shields.io/badge/pragsen98@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=Pragatheesh123&label=Profile+views&color=2F81F7&style=flat-square" alt="Profile views" />
 </p>
