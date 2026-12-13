@@ -2,7 +2,7 @@
 
 # Hi, I'm Pragatheesh Senthil 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI;Turning+messy+data+into+clear+answers;Open+to+Data+%2F+Business+Analyst+roles+%E2%80%94+Jan+2027" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+MS Excel;Turning+messy+data+into+clear+answers;Open+to+Data+%2F+Business+Analyst+roles+%E2%80%94+Jan+2027" alt="Typing SVG" /></a>
 
 <img src="https://komarev.com/ghpvc/?username=Pragatheesh123&label=Profile+views&color=2F81F7&style=for-the-badge" alt="Profile views" />
 
