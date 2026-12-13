@@ -2,7 +2,7 @@
 
 # Hi, I'm Pragatheesh Senthil 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+MS+Excel;Retention+%C2%B7+Churn+%C2%B7+A%2FB+Testing+%C2%B7+Dashboards;Open+to+Data+%2F+Business+Analyst+roles+%E2%80%94+Jan+2027" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Data+Analyst+%7C+SQL+%C2%B7+Python+%C2%B7+Power+BI+%C2%B7+MS+Excel;SELECT+insights+FROM+data%3B;Query.+Analyze.+Visualize.+Repeat." alt="Typing SVG" /></a>
 
 
 </div>
