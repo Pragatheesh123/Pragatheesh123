@@ -69,7 +69,7 @@
       <a href="https://leetcode.com/Pragatheesh15"><img src="https://leetcard.jacoblin.cool/Pragatheesh15?theme=dark&font=Inter&ext=heatmap" alt="LeetCode stats" width="420" /></a>
     </td>
     <td align="center" valign="middle">
-      <a href="https://datalemur.com/sql-interview-questions"><img src="https://img.shields.io/badge/SQL%20solved-0-1E3A8A?style=for-the-badge" alt="DataLemur SQL solved" /></a><br><br>
+      <a href="https://datalemur.com/sql-interview-questions"><img src="https://img.shields.io/badge/SQL%20solved-2-1E3A8A?style=for-the-badge" alt="DataLemur SQL solved" /></a><br><br>
       <img src="https://img.shields.io/badge/Easy-0-2EA043?style=flat-square" />
       <img src="https://img.shields.io/badge/Medium-0-F6C343?style=flat-square" />
       <img src="https://img.shields.io/badge/Hard-0-E8251A?style=flat-square" /><br><br>
